@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Playwright
+playwright-report/
+test-results/
+
+# Data generada (no versionar datos scrapeados)
+data/raw/
+data/processed/
+data/logs/
+data/screenshots/
+data/*.json
+
+# Reportes generados
+reports/
+
+# Sesiones de login guardadas
+data/rappi_session.json
+*.session.json
