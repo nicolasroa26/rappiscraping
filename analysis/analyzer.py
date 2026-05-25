@@ -57,7 +57,7 @@ class DataAnalyzer:
 
     def delivery_time_by_platform(self) -> pd.DataFrame:
         self.df["delivery_time_avg"] = (
-            self.df["delivery_time_min"].fillna(0) + self.df["delivery_time_max"].fillna(0)
+            self.df["delivery_time_min"] + self.df["delivery_time_max"]
         ) / 2
         return (
             self.df.groupby("platform_display")["delivery_time_avg"]
@@ -100,7 +100,7 @@ class DataAnalyzer:
 
     def delivery_time_by_socioeconomic(self) -> pd.DataFrame:
         self.df["delivery_time_avg"] = (
-            self.df["delivery_time_min"].fillna(0) + self.df["delivery_time_max"].fillna(0)
+            self.df["delivery_time_min"] + self.df["delivery_time_max"]
         ) / 2
         return (
             self.df.groupby(["socioeconomic", "platform_display"])["delivery_time_avg"]

@@ -40,7 +40,7 @@ SCRAPER_MAP = {
 }
 
 
-async def run_platform(platform_key: str, addresses: list,
+async def run_platform(platform_key: int, addresses: list,
                        headless: bool, demo_mode: bool,
                        no_fallback: bool = False) -> list:
     ScraperClass = SCRAPER_MAP[platform_key]

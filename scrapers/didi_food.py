@@ -10,6 +10,8 @@ from .demo_data import generate_demo_records
 logger = logging.getLogger(__name__)
 
 CANDIDATE_URLS = [
+    "https://www.didi-food.com/es-MX/",
+    "https://www.didi-food.com/",
     "https://food.didiglobal.com/mx",
     "https://www.didi.com.mx/food",
     "https://food.didiglobal.com",
